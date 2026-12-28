@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAREER - Định hướng tương lai</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="./anh/screenshot-1798464764812.png"
+      type="image/png"
+    />
+  </head>
+
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- ===== HEADER ===== -->
+    <header id="header">
+      <nav class="navbar">
+        <a href="#home" class="brand ios-btn" aria-label="Trang chủ">
+          <div class="brand-icon">
+            <svg
+              class="graduation-cap"
+              viewBox="0 0 64 64"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M5 23L32 9L59 23L32 37L5 23Z" fill="white" />
+
+              <path
+                d="M15 29V42C25 50 39 50 49 42V29L32 38L15 29Z"
+                fill="white"
+                opacity=".85"
+              />
+
+              <path
+                d="M59 23V42"
+                stroke="#FFE58A"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+
+              <circle cx="59" cy="45" r="3" fill="#FFE58A" />
+            </svg>
+          </div>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#home" class="active ios-btn">Trang chủ</a></li>
+          <li><a href="#problem" class="ios-btn">Thực trạng</a></li>
+          <li><a href="#library" class="ios-btn">Ngành nghề</a></li>
+          <li><a href="#share" class="ios-btn">Chia sẻ</a></li>
+          <li><a href="#stats" class="ios-btn">Thống kê</a></li>
+          <li><a href="#solution" class="ios-btn">Giải pháp</a></li>
+          <li><a href="#contact" class="ios-btn">Liên hệ</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button class="theme-btn ios-btn" id="themeBtn">🌙</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===== TRANG CHỦ ===== -->
+      <section class="hero" id="home">
+        <div class="container">
+          <div class="hero-content reveal">
+            <div class="tag">✦ ĐỊNH HƯỚNG TƯƠNG LAI</div>
+
+            <h1>
+              Chọn nghề hôm nay,<br />
+              <span class="gradient-text">Kiến tạo ngày mai.</span>
+            </h1>
+
+            <p>
+              Nghề nghiệp không chỉ quyết định công việc mà còn ảnh hưởng đến
+              tương lai và chất lượng cuộc sống. Hãy hiểu bản thân, khám phá thế
+              giới nghề nghiệp và lựa chọn con đường phù hợp.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#library" class="primary-btn ios-btn"
+                >Khám phá ngành nghề →</a
+              >
+              <a href="#problem" class="secondary-btn ios-btn"
+                >Tìm hiểu vấn đề</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-decoration">🎓</div>
+      </section>
+
+      <!-- ===== THỰC TRẠNG ===== -->
+      <section id="problem">
+        <div class="container">
+          <div class="section-title reveal">
+            <div class="small-title">THE CURRENT SITUATION</div>
+            <h2>Thực trạng chọn nghề của giới trẻ</h2>
+            <p>
+              Những vấn đề phổ biến trong quá trình lựa chọn nghề nghiệp hiện
+              nay.
+            </p>
+          </div>
+
+          <div class="card-grid">
+            <div class="card reveal">
+              <div class="card-icon">🤔</div>
+              <h3>Thiếu định hướng</h3>
+              <p>
+                Nhiều bạn trẻ chưa hiểu rõ năng lực, sở thích và điểm mạnh của
+                bản thân nên gặp khó khăn khi lựa chọn nghề.
+              </p>
+            </div>
+
+            <div class="card reveal">
+              <div class="card-icon">👨‍👩‍👧</div>
+              <h3>Áp lực gia đình</h3>
+              <p>
+                Một số người lựa chọn ngành học theo mong muốn của gia đình thay
+                vì dựa trên đam mê và khả năng cá nhân.
+              </p>
+            </div>
+
+            <div class="card reveal">
+              <div class="card-icon">📱</div>
+              <h3>Ảnh hưởng mạng xã hội</h3>
+              <p>
+                Những xu hướng nghề nghiệp trên mạng có thể khiến giới trẻ chạy
+                theo lựa chọn của người khác.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== NGÀNH NGHỀ ===== -->
+      <section id="library">
+        <div class="container">
+          <div class="section-title reveal">
+            <div class="small-title">CAREER EXPLORATION</div>
+            <h2>Khám phá thế giới nghề nghiệp</h2>
+            <p>Tìm hiểu một số lĩnh vực nghề nghiệp phổ biến hiện nay.</p>
+          </div>
+
+          <div class="filter-area reveal">
+            <button class="filter-btn active ios-btn" data-filter="all">
+              Tất cả
+            </button>
+            <button class="filter-btn ios-btn" data-filter="tech">
+              Công nghệ
+            </button>
+            <button class="filter-btn ios-btn" data-filter="engineering">
+              Kỹ thuật
+            </button>
+            <button class="filter-btn ios-btn" data-filter="business">
+              Kinh tế
+            </button>
+            <button class="filter-btn ios-btn" data-filter="art">
+              Nghệ thuật
+            </button>
+            <button class="filter-btn ios-btn" data-filter="social">
+              Xã hội
+            </button>
+          </div>
+
+          <div class="search-box reveal">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="🔍 Tìm kiếm ngành nghề..."
+            />
+          </div>
+
+          <div class="card-grid" id="careerGrid">
+            <div
+              class="card career-card reveal"
+              data-category="tech"
+              data-name="công nghệ thông tin"
+            >
+              <div class="career-icon">💻</div>
+              <div class="category">CÔNG NGHỆ</div>
+              <h3>Công nghệ thông tin</h3>
+              <p>Phát triển phần mềm, ứng dụng và các hệ thống công nghệ.</p>
+              <button
+                class="detail-btn ios-btn"
+                data-title="Công nghệ thông tin"
+                data-icon="💻"
+                data-description="Lĩnh vực này tập trung vào lập trình, phát triển phần mềm, quản trị hệ thống, dữ liệu và bảo mật. Phù hợp với người yêu thích công nghệ, tư duy logic và giải quyết vấn đề."
+              >
+                Tìm hiểu thêm →
+              </button>
+            </div>
+
+            <div
+              class="card career-card reveal"
+              data-category="business"
+              data-name="quản trị kinh doanh"
+            >
+              <div class="career-icon">📊</div>
+              <div class="category">KINH TẾ</div>
+              <h3>Quản trị kinh doanh</h3>
+              <p>
+                Quản lý hoạt động, xây dựng chiến lược và phát triển doanh
+                nghiệp.
+              </p>
+              <button
+                class="detail-btn ios-btn"
+                data-title="Quản trị kinh doanh"
+                data-icon="📊"
+                data-description="Ngành học trang bị kiến thức về quản lý, marketing, tài chính và vận hành doanh nghiệp. Phù hợp với người thích giao tiếp, tổ chức và tư duy chiến lược."
+              >
+                Tìm hiểu thêm →
+              </button>
+            </div>
+
+            <div
+              class="card career-card reveal"
+              data-category="art"
+              data-name="thiết kế đồ họa"
+            >
+              <div class="career-icon">🎨</div>
+              <div class="category">NGHỆ THUẬT</div>
+              <h3>Thiết kế đồ họa</h3>
+              <p>
+                Sáng tạo hình ảnh, nhận diện thương hiệu và sản phẩm truyền
+                thông.
+              </p>
+              <button
+                class="detail-btn ios-btn"
+                data-title="Thiết kế đồ họa"
+                data-icon="🎨"
+                data-description="Thiết kế đồ họa sử dụng hình ảnh, màu sắc và bố cục để truyền tải thông điệp. Phù hợp với người có tư duy sáng tạo và thẩm mỹ."
+              >
+                Tìm hiểu thêm →
+              </button>
+            </div>
+
+            <div
+              class="card career-card reveal"
+              data-category="social"
+              data-name="tâm lý học"
+            >
+              <div class="career-icon">🧠</div>
+              <div class="category">XÃ HỘI</div>
+              <h3>Tâm lý học</h3>
+              <p>
+                Nghiên cứu hành vi, cảm xúc và hoạt động tinh thần của con
+                người.
+              </p>
+              <button
+                class="detail-btn ios-btn"
+                data-title="Tâm lý học"
+                data-icon="🧠"
+                data-description="Tâm lý học nghiên cứu hành vi và quá trình tinh thần của con người. Lĩnh vực có nhiều hướng như tâm lý học giáo dục, tổ chức và nghiên cứu."
+              >
+                Tìm hiểu thêm →
+              </button>
+            </div>
+
+            <div
+              class="card career-card reveal"
+              data-category="business"
+              data-name="tài chính ngân hàng"
+            >
+              <div class="career-icon">💰</div>
+              <div class="category">KINH TẾ</div>
+              <h3>Tài chính - Ngân hàng</h3>
+              <p>
+                Quản lý dòng tiền, phân tích tài chính và hoạt động ngân hàng.
+              </p>
+              <button
+                class="detail-btn ios-btn"
+                data-title="Tài chính - Ngân hàng"
+                data-icon="💰"
+                data-description="Lĩnh vực liên quan đến tài chính doanh nghiệp, ngân hàng, đầu tư và quản lý rủi ro. Cần sự cẩn thận và tư duy phân tích."
+              >
+                Tìm hiểu thêm →
+              </button>
+            </div>
+
+            <div
+              class="card career-card reveal"
+              data-category="art"
+              data-name="truyền thông"
+            >
+              <div class="career-icon">📸</div>
+              <div class="category">NGHỆ THUẬT</div>
+              <h3>Truyền thông</h3>
+              <p>Sáng tạo nội dung, xây dựng hình ảnh và kết nối cộng đồng.</p>
+              <button
+                class="detail-btn ios-btn"
+                data-title="Truyền thông"
+                data-icon="📸"
+                data-description="Ngành truyền thông bao gồm sáng tạo nội dung, quan hệ công chúng, báo chí và truyền thông số. Phù hợp với người thích giao tiếp và sáng tạo."
+              >
+                Tìm hiểu thêm →
+              </button>
+            </div>
+
+            <div
+              class="card career-card reveal"
+              data-category="engineering"
+              data-name="kỹ thuật cơ khí"
+            >
+              <div class="career-icon">⚙️</div>
+              <div class="category">KỸ THUẬT</div>
+              <h3>Kỹ thuật cơ khí</h3>
+              <p>
+                Thiết kế, chế tạo, vận hành và bảo trì máy móc, thiết bị trong
+                sản xuất.
+              </p>
+              <button
+                class="detail-btn ios-btn"
+                data-title="Kỹ thuật cơ khí"
+                data-icon="⚙️"
+                data-description="Kỹ thuật cơ khí tập trung vào thiết kế, chế tạo và vận hành máy móc, thiết bị. Ngành học phù hợp với người yêu thích vật lý, kỹ thuật và tư duy thực hành."
+              >
+                Tìm hiểu thêm →
+              </button>
+            </div>
+
+            <div
+              class="card career-card reveal"
+              data-category="engineering"
+              data-name="kỹ thuật điện"
+            >
+              <div class="career-icon">⚡</div>
+              <div class="category">KỸ THUẬT</div>
+              <h3>Kỹ thuật điện</h3>
+              <p>
+                Nghiên cứu, thiết kế và phát triển hệ thống điện, thiết bị điện
+                và điều khiển.
+              </p>
+              <button
+                class="detail-btn ios-btn"
+                data-title="Kỹ thuật điện"
+                data-icon="⚡"
+                data-description="Kỹ thuật điện liên quan đến hệ thống điện, thiết bị điện, truyền tải năng lượng và điều khiển. Phù hợp với người có tư duy logic và yêu thích khoa học kỹ thuật."
+              >
+                Tìm hiểu thêm →
+              </button>
+            </div>
+          </div>
+
+          <p id="noResult">Không tìm thấy ngành nghề phù hợp.</p>
+        </div>
+      </section>
+
+      <!-- ===== CHIA SẺ ===== -->
+      <section id="share">
+        <div class="container">
+          <div class="section-title reveal">
+            <div class="small-title">INSPIRATION</div>
+            <h2>Một góc nhìn khác</h2>
+            <p>Đừng để lựa chọn nghề nghiệp chỉ là sự chạy theo số đông.</p>
+          </div>
+
+          <div class="quote-box reveal">
+            <div class="quote-icon">✦</div>
+            <h2>
+              "Hãy lựa chọn nghề nghiệp phù hợp với khả năng, sở thích và giá
+              trị mà bạn muốn theo đuổi."
+            </h2>
+            <p>YOUR FUTURE STARTS WITH YOUR CHOICE</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== THỐNG KÊ ===== -->
+      <section id="stats">
+        <div class="container">
+          <div class="section-title reveal">
+            <div class="small-title">CAREER INSIGHTS</div>
+            <h2>Những yếu tố khi chọn nghề</h2>
+            <p>
+              Các yếu tố quan trọng nên được cân nhắc trong quá trình định hướng
+              nghề nghiệp.
+            </p>
+          </div>
+
+          <div class="stats reveal">
+            <div class="stat-box">
+              <h3>01</h3>
+              <p>Sở thích cá nhân</p>
+            </div>
+
+            <div class="stat-box">
+              <h3>02</h3>
+              <p>Năng lực bản thân</p>
+            </div>
+
+            <div class="stat-box">
+              <h3>03</h3>
+              <p>Nhu cầu xã hội</p>
+            </div>
+          </div>
+
+          <p
+            style="
+              text-align: center;
+              color: var(--muted);
+              font-size: 11px;
+              margin-top: 20px;
+            "
+          >
+            Đây là thứ tự gợi ý để tham khảo, không phải số liệu khảo sát.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== GIẢI PHÁP ===== -->
+      <section id="solution">
+        <div class="container">
+          <div class="section-title reveal">
+            <div class="small-title">YOUR FUTURE</div>
+            <h2>Giải pháp định hướng nghề nghiệp</h2>
+            <p>Một số bước giúp giới trẻ đưa ra lựa chọn phù hợp hơn.</p>
+          </div>
+
+          <div class="solution-list">
+            <div class="solution-item reveal">
+              <div class="solution-number">01</div>
+              <div>
+                <h3>Hiểu rõ bản thân</h3>
+                <p>
+                  Xác định sở thích, điểm mạnh, điểm cần cải thiện và những giá
+                  trị cá nhân.
+                </p>
+              </div>
+            </div>
+
+            <div class="solution-item reveal">
+              <div class="solution-number">02</div>
+              <div>
+                <h3>Tìm hiểu thông tin nghề nghiệp</h3>
+                <p>
+                  Chủ động tìm hiểu chương trình học, môi trường làm việc và yêu
+                  cầu của từng ngành nghề.
+                </p>
+              </div>
+            </div>
+
+            <div class="solution-item reveal">
+              <div class="solution-number">03</div>
+              <div>
+                <h3>Trải nghiệm thực tế</h3>
+                <p>
+                  Tham gia hoạt động ngoại khóa, dự án và trải nghiệm để hiểu
+                  hơn về lĩnh vực mình quan tâm.
+                </p>
+              </div>
+            </div>
+
+            <div class="solution-item reveal">
+              <div class="solution-number">04</div>
+              <div>
+                <h3>Chủ động xây dựng kế hoạch</h3>
+                <p>
+                  Đặt mục tiêu học tập, rèn luyện kỹ năng và thường xuyên đánh
+                  giá lại định hướng của bản thân.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== LIÊN HỆ ===== -->
+      <section id="contact">
+        <div class="container">
+          <div class="section-title reveal">
+            <div class="small-title">GET IN TOUCH</div>
+            <h2>Chia sẻ suy nghĩ của bạn</h2>
+            <p>
+              Bạn nghĩ gì về việc lựa chọn nghề nghiệp của giới trẻ hiện nay?
+            </p>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-group">
+              <label for="name">Họ và tên</label>
+              <input
+                type="text"
+                id="name"
+                placeholder="Nhập tên của bạn"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="example@gmail.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Nội dung chia sẻ</label>
+              <textarea
+                id="message"
+                placeholder="Viết suy nghĩ của bạn..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="form-submit ios-btn">
+              Gửi chia sẻ →
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <p>CAREER - Định hướng nghề nghiệp, kiến tạo tương lai.</p>
+    </footer>
+
+    <!-- ===== MODAL ===== -->
+    <div class="modal" id="careerModal">
+      <div class="modal-content">
+        <button class="close-modal ios-btn" id="closeModal">×</button>
+
+        <div class="modal-icon" id="modalIcon">💻</div>
+        <h2 id="modalTitle">Tên ngành nghề</h2>
+        <p id="modalDescription"></p>
+      </div>
+    </div>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="script.js"></script>
+  </body>
+</html>
